@@ -1,0 +1,21 @@
+COMO GERAR O APK PELO CELULAR (SEM COMPUTADOR)
+
+Você vai precisar de uma conta gratuita no GitHub.
+
+1. No Chrome, entre em https://github.com e faça login/crie uma conta.
+2. Toque no + e escolha New repository.
+3. Nome: carvalho-brawl
+4. Marque Public (necessário para usar Actions sem cobrança em conta gratuita, conforme limites atuais) e toque em Create repository.
+5. Na página do repositório, use Add file > Upload files.
+6. Extraia o ZIP do projeto no celular usando o app de arquivos. Envie TODO o conteúdo da pasta, incluindo a pasta .github. Se o site não mostrar arquivos/pastas ocultas, crie a pasta .github/workflows e o arquivo build-apk.yml com o conteúdo que está no ZIP.
+7. Toque em Commit changes.
+8. Abra a aba Actions do repositório e selecione “Gerar APK CARVALHO BRAWL”.
+9. Toque em Run workflow e confirme.
+10. Espere o processo terminar com marca verde. Abra a execução e baixe o artefato Carvalho-Brawl-APK.
+11. Extraia o ZIP baixado; dentro estará app-debug.apk. Toque nele para instalar.
+
+Observações:
+- O arquivo app-debug.apk é um APK de teste, não publicado na Play Store.
+- O Android pode pedir autorização para instalar apps desta fonte.
+- Não compartilhe tokens, senhas ou códigos de login.
+- O projeto não contém assinatura de distribuição para Play Store.
